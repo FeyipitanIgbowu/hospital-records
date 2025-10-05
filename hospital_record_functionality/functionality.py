@@ -119,5 +119,5 @@ class HospitalRecord:
         self.appointments.append(appointment)
         return f"Appointment booked with Dr {doctor_name} for {patient_name}"
 
-    def
+
 

@@ -90,6 +90,3 @@ class TestAppointment(unittest.TestCase):
         self.assertRaises(ValueError, self.hospital.book_appointment,1, "Feyipitan Igbowu","2025-01-18", "8:00" )
 
 
-
-
-

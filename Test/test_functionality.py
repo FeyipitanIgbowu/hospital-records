@@ -1,7 +1,6 @@
 import unittest
 
-from hospital_record_functionality.functionality import Doctor, Patient, HospitalRecord
-
+from hospital_record_functionality.hospital_records import Doctor, Patient, HospitalRecord
 
 class TestDoctor(unittest.TestCase):
 
